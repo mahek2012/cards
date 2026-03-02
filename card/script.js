@@ -158,3 +158,12 @@ upBtn.addEventListener('click', () => {
   }
 });
 //down btn
+let downBtn = document.querySelector("#downBtn");
+
+downBtn.addEventListener('click', () => {
+  let firstChild = stack.firstElementChild;
+  
+  if (firstChild){
+    stack.append(firstChild, stack.firstElementChild);
+  }
+});
